@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1017">
+  <title>Расписание · Zore</title>
+  <link rel="icon" href="./assets/icons/192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  
+  
+  <link rel="stylesheet" href="./app-31229034.css">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>Для работы планировщика включите JavaScript.</noscript>
+  <script type="module" src="./app-31229034.js"></script>
+  <script>
+    if (location.protocol==='file:') document.getElementById('app').textContent='Запустите start.cmd и откройте http://127.0.0.1:5179/'
+  </script>
+<script>
+    const checkSite=async()=>{
+      if(document.hidden||document.getElementById('siteUpdate'))return
+      try{
+        const r=await fetch('./update.json?t='+Date.now(),{cache:'no-store'})
+        if(!r.ok||JSON.parse((await r.json()).payload).code<=31229034)return
+        const btn=document.createElement('button')
+        btn.id='siteUpdate'
+        btn.textContent='Обновить сайт'
+        btn.style.cssText='position:fixed;bottom:20px;right:16px;background:#b9a2ff;color:#151523;padding:12px;z-index:1000'
+        btn.onclick=()=>location.reload()
+        document.body.append(btn)
+      }catch{}
+    }
+    setInterval(checkSite,60000)
+    document.addEventListener('visibilitychange',checkSite)
+  </script></body>
+</html>
+

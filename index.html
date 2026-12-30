@@ -9,12 +9,12 @@
   <link rel="manifest" href="./manifest.webmanifest">
   
   
-  <link rel="stylesheet" href="./app-31229034.css">
+  <link rel="stylesheet" href="./app-31400772.css">
 </head>
 <body>
   <div id="app"></div>
   <noscript>Для работы планировщика включите JavaScript.</noscript>
-  <script type="module" src="./app-31229034.js"></script>
+  <script type="module" src="./app-31400772.js"></script>
   <script>
     if (location.protocol==='file:') document.getElementById('app').textContent='Запустите start.cmd и откройте http://127.0.0.1:5179/'
   </script>
@@ -23,7 +23,7 @@
       if(document.hidden||document.getElementById('siteUpdate'))return
       try{
         const r=await fetch('./update.json?t='+Date.now(),{cache:'no-store'})
-        if(!r.ok||JSON.parse((await r.json()).payload).code<=31229034)return
+        if(!r.ok||JSON.parse((await r.json()).payload).code<=31400772)return
         const btn=document.createElement('button')
         btn.id='siteUpdate'
         btn.textContent='Обновить сайт'

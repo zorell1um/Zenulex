@@ -1,5 +1,5 @@
-const version = 'zore-plan-31229034'
-const assets = ["./","./index.html","./plan.html","./manifest.webmanifest","./assets/icons/192.png","./assets/icons/512.png","./vendor/preact.txt","./vendor/htm.txt","./app-31229034.js","./app-31229034.css"]
+const version = 'zore-plan-31400772'
+const assets = ["./","./index.html","./plan.html","./manifest.webmanifest","./assets/icons/192.png","./assets/icons/512.png","./vendor/preact.txt","./vendor/htm.txt","./app-31400772.js","./app-31400772.css"]
 self.addEventListener('install', event => event.waitUntil((async()=>{
   const cache=await caches.open(version)
   await cache.addAll(assets)
